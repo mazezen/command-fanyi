@@ -17,7 +17,13 @@
 ```shell
 curl -sSL https://raw.githubusercontent.com/mazezen/command-fanyi/refs/heads/master/install.sh | bash
 ```
-2. Windows
+2. Linux
+```shell
+curl -L -o fanyi https://github.com/mazezen/command-fanyi/releases/download/v1.0.2/command-fanyi-linux-amd64
+chmod +x fanyi
+sudo mv fanyi /usr/local/bin/fanyi
+```
+3. Windows
 Download link： https://github.com/mazezen/command-fanyi/releases/download/v1.0.2/command-fanyi-amd64-windows.exe
 
 ## Example
